@@ -1,0 +1,15 @@
+$TTL    604800
+@       IN      SOA     dns-server.saloum.sn. admin.saloum.sn. (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+
+; Serveur de noms
+@       IN      NS      dns-server.saloum.sn.
+
+; Enregistrements A
+dns-server      IN      A       172.21.89.1
+@               IN      A       172.21.89.2
+www             IN      A       172.21.89.2

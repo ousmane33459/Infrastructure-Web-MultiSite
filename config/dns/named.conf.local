@@ -1,0 +1,11 @@
+# Zone pour sine.sn
+zone "sine.sn" {
+    type master;
+    file "/etc/bind/zones/db.sine.sn";
+};
+
+# Zone pour saloum.sn
+zone "saloum.sn" {
+    type master;
+    file "/etc/bind/zones/db.saloum.sn";
+};
