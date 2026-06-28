@@ -1,4 +1,4 @@
-# DAR2 — Déploiement d'une Infrastructure Web Multi-Site (DNS & LAMP)
+# Déploiement d'une Infrastructure Web Multi-Site (DNS & LAMP)
 
 **Université Gaston Berger de Saint-Louis — L3 Informatique Réseaux**
 **Architecture TCP/IP — Enseignant : M. Maissa Mbaye**
