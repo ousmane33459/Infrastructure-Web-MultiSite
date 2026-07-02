@@ -2,7 +2,7 @@
 
 **Université Gaston Berger de Saint-Louis — L3 Informatique Réseaux**
 **Architecture TCP/IP — Enseignant : M. Maissa Mbaye**
-**Auteur : Ousmane SANE (P331134) — Année académique 2025/2026**
+**Auteur : Ousmane SANE  — Année académique 2025/2026**
 
 ---
 
